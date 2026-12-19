@@ -1,0 +1,7 @@
+Region,Category,sum,mean,count
+East,Books,2280.0,760.0,3
+East,Clothes,1090.0,363.3333333333333,3
+North,Books,980.0,490.0,2
+North,Clothes,1200.0,600.0,2
+South,Books,620.0,310.0,2
+South,Clothes,1695.0,565.0,3
